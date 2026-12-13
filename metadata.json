@@ -1,0 +1,6 @@
+{
+  "name": "Getränke-Zustellung",
+  "description": "Offline-fähige Android-App für Getränke-Zustellfahrer mit Softdrink2000-Abgleich, Leergut-Pfandkatalog, Ladeliste, Unterschrift, Belegdruck und Tagesabschluss.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
